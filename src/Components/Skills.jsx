@@ -51,6 +51,14 @@ const Skills = ({ darkMode }) => {
       imageSrc: "https://icon.icepanel.io/Technology/png-shadow-512/Vercel.png",
       name: "Vercel",
     },
+    {
+      imageSrc: "https://mahin.vercel.app/Images/postman.png",
+      name: "Postman",
+    },
+    {
+      imageSrc: "https://mahin.vercel.app/Images/chakra-ui.png",
+      name: "Chakra UI",
+    }
   ];
 
   return (
